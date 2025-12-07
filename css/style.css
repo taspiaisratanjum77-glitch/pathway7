@@ -1,0 +1,35 @@
+h1
+{
+   color: red;
+   font-size: 20px;
+}
+.bg{
+    background-color: blue;
+}
+#text {
+    font-size: 50px black
+}
+.odd {
+color: blueviolet;
+}
+img
+{
+   width: 100;
+   align-content: center;
+}
+.box
+{
+    color: aquamarine;
+}
+h2:first-child
+{
+    color: red;
+}
+h2:nth-child(even){
+ color: green;
+}
+h2:nth-child(odd)
+{
+    color: brown;
+    text-align: center;
+}
